@@ -1,2 +1,2 @@
-# git-version-control
-my own git version control system
+# git version control
+hello, i am Dane d'Aulnis de Bourouill, or otherwise known as lostdyn, in this project i am building a git version control system in order to build knowledge and become good at coding. here you will find me working with Rust. i have made this project while using as a structuring tool, mainly to help me structure how to go about building this project, AI is never used to code for me.
